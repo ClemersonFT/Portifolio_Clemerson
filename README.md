@@ -1,5 +1,46 @@
-# Vue 3 + TypeScript + Vite
+# Clemerson — Portfólio
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e trajetória como estudante de Engenharia de Software.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+🔗 **Acesse:** [seu-link-do-portfolio]
+
+## 🚀 Sobre o projeto
+
+Este projeto é meu portfólio pessoal, desenvolvido com foco em uma interface simples, responsiva e objetiva.
+
+A ideia é apresentar um pouco sobre mim, minhas principais tecnologias e projetos que desenvolvi ao longo da faculdade e por conta própria.
+
+## 🛠️ Tecnologias
+
+* Vue
+* TypeScript
+* HTML5
+* CSS3
+* Vite
+
+## 📂 Estrutura
+
+O portfólio é dividido em algumas seções principais:
+
+* **Sobre** — um pouco sobre minha trajetória e interesses na área.
+* **Projetos** — projetos acadêmicos e pessoais.
+* **Skills** — tecnologias e ferramentas que utilizo.
+* **Contato** — formas de entrar em contato comigo.
+
+O projeto estará disponível no endereço informado pelo Vite no terminal.
+
+## 📌 Objetivo
+
+Além de servir como meu portfólio, este projeto também é uma forma de praticar desenvolvimento frontend, organização de código e construção de interfaces utilizando tecnologias que fazem parte da minha formação.
+
+## 👨‍💻 Sobre mim
+
+Sou estudante de Engenharia de Software na Univille, com interesse em desenvolvimento full-stack.
+
+Tenho trabalhado principalmente com **Vue, TypeScript, Java, Spring Boot, SQL e Docker**, desenvolvendo projetos acadêmicos e pessoais para colocar em prática o que venho aprendendo.
+
+---
+
+**Clemerson Freisleben Troian**
+
+Engenharia de Software · Desenvolvimento Full-stack
