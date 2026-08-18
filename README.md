@@ -2,7 +2,7 @@
 
 Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e trajetória como estudante de Engenharia de Software.
 
-🔗 **Acesse:** [seu-link-do-portfolio]
+🔗 **Acesse:** https://portifolio-clemerson-jrd9.vercel.app/
 
 ## 🚀 Sobre o projeto
 
